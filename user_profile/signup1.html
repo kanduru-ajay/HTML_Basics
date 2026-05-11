@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style2.css">
+    <title>Student Registration System</title>
+</head>
+<body>
+   <h1>Mother Theresa Institute of Engineering and Technology</h1>
+<h3>College Admission System</h3>
+
+<!-- Menu Buttons -->
+<div class="menu">
+  <button onclick="showForm()">Add Student</button>
+  <button onclick="showStudents()">View Student</button>
+  <button onclick="generateReport()">Reports</button>
+  <button onclick="updateMode()">Update Student</button>
+  <button onclick="deleteMode()">Delete Student</button>
+  <button onclick="backupMode()">Backup</button>
+  <button onclick="restoreMode()">Restore</button>
+  <button onclick="exitApp()">Exit</button>
+</div>
+
+<!-- FORM -->
+<div id="formSection">
+  <h2>Student Registration</h2>
+
+   <div class="form-group">
+   <label for="reg">Student Reg. No.</label>
+<input type="text" id="reg">
+
+  </div>
+
+  <div class="form-group">
+    <label for="name">Student Name</label>
+    <input type="text" id="name">
+  </div>
+<div class="form-group">
+    <label for="level">Program Level</label>
+    <select id="level">
+      <option value="">Select Level</option>
+      <option>B.Tech</option>
+      <option>M.Tech</option>
+      <option>PG</option>
+      <option>Degree</option>
+      
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="branch">Branch</label>
+    <select id="branch">
+      <option value="">Select Branch</option>
+      <option>CSE</option>
+      <option>ECE</option>
+      <option>MECH</option>
+      <option>CIVIL</option>
+      <option>EEE</option>
+      <option>AI&DS</option>
+      <option>MBA</option>
+      <option>MCA</option>
+      <option>Degree</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="year">Year</label>
+    <select id="year">
+      <option value="">Select Year</option>
+      <option>1</option>
+      <option>2</option>
+      <option>3</option>
+      <option>4</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="semester">Semester</label>
+    <select id="semester">
+      <option value="">Select Semester</option>
+      <option>1</option>
+      <option>2</option>
+      <option>3</option>
+      <option>4</option>
+      <option>5</option>
+      <option>6</option>
+      <option>7</option>
+      <option>8</option>
+    </select>
+  </div>
+
+  
+
+  <button onclick="saveStudent()">Save Student</button>
+</div>
+
+<!-- TABLE -->
+<div id="tableSection">
+  <h2>Student List</h2>
+  <table border="1">
+    <thead>
+      <tr>
+        <th>Reg No</th>
+        <th>Name</th>
+        <th>Level</th>
+        <th>Branch</th>
+        <th>Year</th>
+        <th>Semester</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="studentTable"></tbody>
+  </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html> 
+
+
+  

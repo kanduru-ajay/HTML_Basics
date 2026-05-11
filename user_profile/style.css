@@ -1,0 +1,213 @@
+/* General */
+/* body {
+    background: yellow;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f8;
+}
+
+/* Navbar */
+/* nav {
+    background-color: #222;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    margin: 0;
+}
+
+.nav-links a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Hero */
+/* .hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h2 {
+    font-size: 32px;
+} */
+
+/* .hero p {
+    color: #555;
+}
+
+.hero button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background-color: #0056b3;
+} */
+
+/* Sections */
+/* section {
+    padding: 40px 20px;
+}
+
+/* Projects */
+/* .projects {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 30%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}  */
+
+/* .project-card h3 {
+    margin-top: 0;
+}
+
+/* Form */
+/* form {
+    max-width: 400px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button[type="submit"] {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+} */ 
+
+/* button[type="submit"]:hover {
+    background-color: #218838;
+}  */
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background:
+        linear-gradient(rgba(245,248,255,0.9), rgba(245,248,255,0.9)),
+        url("https://images.unsplash.com/photo-1523240795612-9a054b0db644") center/cover no-repeat;
+}
+.wrapper {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.college-name {
+    font-size: 10px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: black;
+    text-align: center;
+}
+.subtitle {
+    font-size: 11px;
+    color: #64748b;
+    margin-bottom: 10px;
+}
+.container {
+    width: 280px;
+    padding: 16px;
+    background: cyan;
+    border-radius: 6px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+}
+h2 {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+label {
+    font-size: 11px;
+    margin-top: 5px;
+    display: block;
+}
+input, select {
+    width: 100%;
+    height: 28px;
+    margin-top: 2px;
+    border-radius: 3px;
+    border: 1px solid #ccc;
+    padding: 4px 6px;
+    font-size: 11px;
+}
+input:focus, select:focus {
+    outline: none;
+    border-color: blue;
+    box-shadow: 0 0 4px rgba(37, 99, 235, 0.3);
+}
+.buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 5px;
+    margin-top: 8px;
+}
+button, .exit {
+    height: 28px;
+    font-size: 11px;
+    border-radius: 3px;
+    border: none;
+    cursor: pointer;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: 0.2s;
+}
+.login { background: blue; }
+.create { background: green; }
+.confirm { background: blue; }
+.clear { background: orange; color: black; }
+.exit { background: red; }
+.login:hover { background: blue; }
+.create:hover { background: green; }
+.confirm:hover { background: blue; }
+.clear:hover { background: orange; color: white; }
+.exit:hover { background: red; }
+.divider {
+    height: 1px;
+    background: #e5e7eb;
+    margin: 6px 0;
+}
+.links {
+    text-align: center;
+    margin-top: 6px;
+}
+.links a {
+    font-size: 11px;
+    color:blue;
+    text-decoration: none;
+    display: block;
+    margin: 2px 0;
+}
+
+
